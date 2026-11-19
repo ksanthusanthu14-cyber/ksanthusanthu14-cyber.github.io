@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="K Santhosh: Electronics and Communication Engineering student building embedded systems, RTL designs, AI/ML pipelines and full-stack applications.">
+<meta property="og:title" content="K Santhosh | Engineering Portfolio">
+<meta property="og:description" content="Embedded systems, RTL design, AI/ML and software projects.">
+<title>K Santhosh | Engineering Portfolio</title>
+<style>
+:root{--bg:#fff;--alt:#f5f7fb;--fg:#141c2e;--muted:#566177;--ac:#1f3a5f;--ac2:#2f6fd6;--card:#fff;--line:#dfe4ec;--tag:#e8eef8;--sh:0 1px 2px rgba(20,28,46,.06),0 8px 24px rgba(20,28,46,.06);--on:#fff;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1322;--alt:#101a2d;--fg:#e8ecf4;--muted:#9aa6bd;--ac:#9dbcff;--ac2:#6f9cff;--card:#142036;--line:#25324b;--tag:#1c2b47;--sh:none;--on:#0c1322;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1322;--alt:#101a2d;--fg:#e8ecf4;--muted:#9aa6bd;--ac:#9dbcff;--ac2:#6f9cff;--card:#142036;--line:#25324b;--tag:#1c2b47;--sh:none;--on:#0c1322;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 70px)}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--ac2);text-decoration:none}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:30}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:10;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{max-width:1040px;margin:auto;padding:12px 24px;display:flex;align-items:center;gap:22px}
+.logo{font-weight:800;color:var(--ac);letter-spacing:.03em;margin-right:auto;white-space:nowrap}
+.links{display:flex;gap:20px;overflow-x:auto;white-space:nowrap}
+.links a{color:var(--muted);font-size:14px;font-weight:500}.links a.on,.links a:hover{color:var(--ac)}
+.ib{border:1px solid var(--line);background:var(--card);color:var(--fg);border-radius:8px;width:36px;height:36px;cursor:pointer;font-size:16px;flex:none}
+.wrap{max-width:1040px;margin:auto;padding:0 24px}
+.hero{padding:72px 0 52px;display:grid;gap:28px}
+.badge{display:inline-flex;gap:8px;align-items:center;font-size:13px;font-weight:600;color:var(--ac);background:var(--tag);padding:5px 12px;border-radius:20px}
+.badge i{width:8px;height:8px;border-radius:50%;background:#22a05a}
+h1{font-size:clamp(38px,7vw,64px);line-height:1.05;margin:16px 0 12px;letter-spacing:-.02em}h1 span{color:var(--ac2)}
+.sub{font-size:clamp(17px,2.4vw,21px);color:var(--muted);max-width:720px;margin:0 0 26px}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;padding:10px 18px;border-radius:8px;border:1px solid var(--line);font:600 15px inherit;font-family:inherit;color:var(--fg);background:var(--card);cursor:pointer}
+.btn.p{background:var(--ac);border-color:var(--ac);color:var(--on)}.btn:hover{filter:brightness(.95)}.btn.s{padding:6px 12px;font-size:13px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;box-shadow:var(--sh)}
+.stat b{display:block;font-size:24px;color:var(--ac);line-height:1.2}.stat span{font-size:13px;color:var(--muted)}
+section{padding:60px 0}.alt{background:var(--alt)}
+.eye{font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ac2);margin:0 0 6px}
+h2{font-size:clamp(26px,4vw,34px);margin:0 0 10px;letter-spacing:-.01em}
+.intro{color:var(--muted);max-width:700px;margin:0 0 28px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px;box-shadow:var(--sh)}
+.card h3{margin:0 0 4px;font-size:18px}
+.sk h3{font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ac);margin:0 0 12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}.tags span{background:var(--tag);border-radius:6px;padding:3px 10px;font-size:13px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.chip{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:20px;padding:6px 16px;font:600 14px inherit;font-family:inherit;cursor:pointer}
+.chip.on{background:var(--ac);border-color:var(--ac);color:var(--on)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));gap:20px}
+.proj{display:flex;flex-direction:column;cursor:pointer;transition:transform .15s,border-color .15s}.proj:hover,.proj:focus-visible{transform:translateY(-3px);border-color:var(--ac2);outline:none}
+.top{display:flex;justify-content:space-between;gap:10px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ac2);margin-bottom:8px}
+.st{font-weight:600;letter-spacing:0;text-transform:none;color:var(--muted);border:1px solid var(--line);border-radius:10px;padding:0 8px;white-space:nowrap}
+.proj p{color:var(--muted);font-size:15px;margin:8px 0 14px}.proj .tags{margin-bottom:14px}
+.more{margin-top:auto;font-size:14px;font-weight:600;color:var(--ac2)}
+dialog{border:1px solid var(--line);border-radius:14px;background:var(--bg);color:var(--fg);width:min(760px,calc(100% - 24px));max-height:calc(100% - 40px);padding:0;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(8,12,22,.6)}
+.dh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;padding:22px 24px 0}
+.dh h3{margin:0;font-size:22px}.db{padding:8px 24px 24px}
+.db h4{margin:18px 0 6px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;color:var(--ac)}.db p{margin:0;color:var(--muted)}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:6px 0}
+.flow b{background:var(--tag);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-size:13px}.flow i{color:var(--ac2);font-style:normal}
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 22px 24px}.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--ac2);border:2px solid var(--bg)}
+.tl b{display:block}.tl small{color:var(--muted)}
+form{display:grid;gap:12px;max-width:560px;margin:0 auto;text-align:left}
+input,textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--fg);font:inherit}
+.contact{text-align:center}.contact .btns{justify-content:center}
+footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted);font-size:14px}
+@media print{header,.ib,.chips{display:none}section{padding:24px 0}.card{box-shadow:none}}
+</style>
+</head>
+<body>
+<header><div class="bar"><span class="logo">K SANTHOSH</span>
+<nav class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+<button class="ib" id="tg" aria-label="Toggle theme">◐</button></div></header>
+<main>
+<div class="wrap hero" id="top"><div>
+<span class="badge"><i></i>Open to internships and graduate roles, 2027</span>
+<h1>Engineering at the intersection of <span>hardware, software and AI</span></h1>
+<p class="sub">Final-year Electronics and Communication Engineering student building embedded sensing systems, RTL designs, machine-learning pipelines and full-stack applications.</p>
+<div class="btns" id="hb"><a class="btn p" href="#projects">View projects</a><a class="btn" href="https://github.com/ksanthusanthu14-cyber">GitHub</a><a class="btn" href="https://linkedin.com/in/k-santhosh-249218440">LinkedIn</a></div></div>
+<div class="stats"><div class="stat"><b>8.5 / 10</b><span>CGPA, B.E. ECE</span></div><div class="stat"><b>10</b><span>Case-study projects</span></div><div class="stat"><b>ICECCC 2026</b><span>Research presented</span></div><div class="stat"><b>July 2027</b><span>Expected graduation</span></div></div></div>
+
+<section class="alt" id="about"><div class="wrap"><p class="eye">About</p><h2>Practical engineering, built end to end</h2>
+<p class="intro">I study at AMC Engineering College, Bengaluru, and work across embedded systems, digital design, AI/ML and software. I like projects where a signal travels from a sensor to a decision, and I document every build so it can be reproduced and reviewed.</p>
+<div class="two"><div class="card"><h3>Education</h3><p style="margin:6px 0 0;color:var(--muted)">B.E. Electronics and Communication Engineering<br>AMC Engineering College, Bengaluru<br>Expected July 2027 · CGPA 8.5 / 10</p></div>
+<div class="card"><h3>How I work</h3><p style="margin:6px 0 0;color:var(--muted)">I state the scope of each project plainly, test what I build, write setup documentation, and keep prototype results separate from validated ones.</p></div></div></div></section>
+
+<section id="skills"><div class="wrap sk"><p class="eye">Skills</p><h2>Technical toolkit</h2><p class="intro">The tools I use across hardware, software and machine learning.</p><div class="two" id="sk"></div></div></section>
+
+<section class="alt" id="projects"><div class="wrap"><p class="eye">Projects</p><h2>Case studies</h2>
+<p class="intro">Select any project to open its case study: goal, approach, system flow, stack and honest scope.</p>
+<div class="chips" id="chips"></div><div class="grid" id="grid"></div>
+<p style="color:var(--muted);font-size:14px;margin:18px 0 0">Source code is on <a href="https://github.com/ksanthusanthu14-cyber">GitHub</a>. Some repositories are private; access is available on request.</p></div></section>
+
+<section id="credentials"><div class="wrap"><p class="eye">Credentials</p><h2>Research, certifications and activities</h2><p class="intro">What I have presented, completed and joined.</p>
+<ul class="tl">
+<li><b>ICECCC 2026: Paper presented</b>“A Deep Learning Approach for Real-Time Bradycardia Prediction Using ECG Signals”<br><small>CMR Institute of Technology, Bengaluru · 17–18 Jul 2026</small></li>
+<li><b>NPTEL: Artificial Intelligence: Concepts and Techniques</b>12-week course, score 94%<br><small>Jul–Oct 2026</small></li>
+<li><b>Simplilearn SkillUp: Introduction to Generative AI Studio</b>Google Cloud course completion<br><small>18 Oct 2025</small></li>
+<li><b>Cisco Networking Academy</b>Introduction to Cybersecurity; Introduction to IoT and Digital Transformation<br><small>13 Oct 2025</small></li>
+<li><b>Smart India Hackathon 2025</b>Participated in the internal round at AMC Engineering College<br><small>19 Sep 2025</small></li>
+<li><b>IETE Students Forum</b>Student member, AMC Engineering College<br><small>2024–2027</small></li></ul></div></section>
+
+<section class="alt contact" id="contact"><div class="wrap"><p class="eye">Contact</p><h2>Let’s work together</h2>
+<p class="intro" style="margin:0 auto 22px">Open to internships and graduate roles in embedded systems, RTL design, AI/ML and software engineering.</p>
+<form id="cf"><input id="n" placeholder="Your name" required><input id="e" type="email" placeholder="Your email" required><textarea id="m" rows="4" placeholder="Message" required></textarea><button class="btn p" type="submit" style="justify-content:center">Send message</button></form>
+<div class="btns" style="margin-top:20px"><a class="btn" href="mailto:ksanthusanthu14@gmail.com">ksanthusanthu14@gmail.com</a><button class="btn" id="cp">Copy email</button><a class="btn" href="https://linkedin.com/in/k-santhosh-249218440">LinkedIn</a><a class="btn" href="https://github.com/ksanthusanthu14-cyber">GitHub</a></div>
+<div class="btns" id="rs" style="margin-top:12px"></div>
+<p style="color:var(--muted);margin-top:18px">Bengaluru, India · +91 82777 12007</p></div></section>
+</main>
+<footer>© 2026 K Santhosh</footer>
+<dialog id="dg"></dialog>
+
+<script>
+var CFG={RESUMES:[{l:"Download resume",u:"assets/K_Santhosh_Resume.pdf"},{l:"Software resume",u:"assets/K_Santhosh_Software_Engineer_Resume.pdf"},{l:"AI/ML resume",u:"assets/K_Santhosh_AI_ML_Engineer_Resume.pdf"},{l:"VLSI/RTL resume",u:"assets/K_Santhosh_VLSI_RTL_Design_Resume.pdf"},{l:"Full portfolio (PDF)",u:"assets/K_Santhosh_Engineering_Portfolio.pdf"}],LINKS:{}};
+/* RESUMES: [{l:"Resume",u:"assets/K_Santhosh_Resume.pdf"}]   LINKS: {1:{repo:"https://...",demo:"https://..."}} (project number) */
+var SK=[["Languages","Python C C++ Java JavaScript SQL Verilog Dart"],["Embedded & Hardware","ESP32|Raspberry Pi|Arduino|UART|SPI|I²C|MAX30102|Grove GSR"],["Digital Design","FSMs|FIFO|RISC-V RV32I|APB|Icarus Verilog|GTKWave|Yosys|OpenROAD"],["AI / ML","scikit-learn|PyTorch|OpenCV|MediaPipe|DQN|MLflow|DVC|Ollama"],["Web & Backend","React|Node.js|Express|Flask|FastAPI|REST|JWT|MongoDB|PostgreSQL|SQLite"],["Tools & Practices","Git|GitHub Actions|Docker|Linux|Maven|JUnit 5|Wireshark|Scapy"]];
+var C={all:"All",emb:"Embedded & RTL",ai:"AI / ML",sw:"Software",sec:"Networking & Security"};
+var P=[
+{t:"Adaptive Learning with Physiological Signals",k:"Embedded · AI/ML",c:"emb ai",s:"In progress",d:"A closed-loop learning system: an ESP32 acquires heart-rate and GSR data, a Raspberry Pi processes it, and a Deep Q-Network selects difficulty changes, hints and extra time.",g:"Adapt quiz difficulty and support actions to a learner using physiological signals and interaction data.",a:"ESP32 sensor acquisition feeds a Raspberry Pi processing stage. A six-feature learner state (heart rate, GSR, stress and attention estimates, accuracy, response time) drives a DQN with actions EASY, MEDIUM, HARD, GIVE_HINT and EXTRA_TIME.",f:["MAX30102 · GSR · TMP36","ESP32","Raspberry Pi","DQN policy","Adaptive action"],x:["ESP32","Raspberry Pi 4","MAX30102","Grove GSR","DQN","Python","Unity"],o:"Academic project; end-to-end integration with the Unity interface is in progress. It makes no claim of clinical stress or attention measurement."},
+{t:"RTL Design in Verilog",k:"Digital Design",c:"emb",s:"In progress",d:"Digital-design exercises covering FSMs, counters, a synchronous FIFO, APB and UART interfaces, and the structure of a simple RV32I processor.",g:"Build a solid RTL foundation and become fluent in the simulate, debug and synthesize loop.",a:"Exercises are written in Verilog, simulated with Icarus Verilog and inspected as waveforms in GTKWave. I also set up an open-source Yosys and OpenROAD-flow-scripts environment on Ubuntu (WSL).",f:["Verilog RTL","Icarus Verilog","GTKWave waveforms","Yosys synthesis"],x:["Verilog","Icarus Verilog","GTKWave","Yosys","OpenROAD"],o:"Learning projects. Toolchain setup and exploration only; no tapeout or sign-off is claimed."},
+{t:"Nexora Learning Platform",k:"Full Stack",c:"sw",s:"",d:"A learning platform with a React and Vite frontend, an Express REST API, MongoDB persistence and JWT authentication.",g:"Build an authenticated, API-driven learning application with reproducible setup.",a:"React and Vite client calls a Node.js and Express REST API. Mongoose models persist data in MongoDB, passwords are hashed with bcrypt and sessions use JWT. Local setup and API usage are documented.",f:["React + Vite","Express REST API","Mongoose","MongoDB"],x:["React","Vite","Node.js","Express","MongoDB","JWT","bcrypt"],o:"Application with setup documentation; not presented as production software."},
+{t:"GenAI and MLOps Engineering Capstone",k:"MLOps",c:"ai sw",s:"",d:"Containerized FastAPI services with validation, automated tests, CI, and an ML lifecycle using DVC and MLflow.",g:"Practise the engineering around a model: APIs, testing, reproducibility and monitoring.",a:"FastAPI endpoints with file validation and upload handling run in Docker. Automated tests and GitHub Actions CI act as quality gates, while DVC and MLflow cover data versioning, model tracking and drift or retraining exercises.",f:["FastAPI","Tests + CI","Docker","DVC + MLflow"],x:["FastAPI","Docker","GitHub Actions","DVC","MLflow"],o:"Retrieval is TF-IDF based; semantic retrieval and LLM generation are not yet integrated."},
+{t:"Attention Detection Prototype",k:"Computer Vision",c:"ai",s:"",d:"A webcam pipeline that turns face landmarks into head-pose, gaze and blink indicators and a heuristic attention score.",g:"Explore a lightweight visual signal for attention that can feed an adaptive system.",a:"MediaPipe face landmarks provide geometric features, including head pose, gaze, blink and mouth indicators, which are combined into a heuristic score.",f:["Webcam","MediaPipe landmarks","Geometric features","Attention score"],x:["Python","OpenCV","MediaPipe"],o:"The score is a visual proxy, not a measure of internal attention or cognitive state."},
+{t:"Smart Recommend AI",k:"Recommendation",c:"ai sw",s:"",d:"A Flask API that reads natural-language requests, extracts budget intent and ranks products by content similarity and feedback.",g:"Return relevant products for a free-text request within the user’s budget.",a:"The request is parsed for intent and budget, candidates are ranked by content-based similarity, and feedback scoring adjusts the ranking. A Flask API and browser demo expose it.",f:["Request text","Intent + budget","Similarity ranking","Feedback score","Flask API"],x:["Python","Flask","Content similarity"],o:"Prototype; ranking accuracy is not independently validated."},
+{t:"Network Traffic Analyzer",k:"Networking",c:"sec",s:"",d:"A desktop tool for packet capture and filtering, traffic statistics and visualization, with PCAP and CSV export.",g:"Make live traffic easy to inspect and export for offline analysis.",a:"Scapy captures and filters packets, the app computes traffic statistics, Matplotlib visualizes them in a Tkinter interface, and results export to PCAP and CSV.",f:["Capture (Scapy)","Filter","Statistics","Visualize + export"],x:["Python","Scapy","Tkinter","Matplotlib"],o:"Used in a controlled environment, only on networks where capture is permitted."},
+{t:"AI Sentinel SOC Educational Lab",k:"Security Analytics",c:"sec",s:"",d:"A local security-operations prototype combining Suricata, Zeek and YARA with a Python interface and Streamlit dashboard.",g:"Learn how security telemetry is ingested, analyzed and reviewed.",a:"Suricata, Zeek and YARA produce events that a Python layer stores in SQLite, and a Streamlit dashboard supports review, using controlled or synthetic data.",f:["Suricata · Zeek · YARA","Python","SQLite","Streamlit"],x:["Suricata","Zeek","YARA","Ollama","Streamlit","SQLite"],o:"Educational lab; not a production SOC or live enterprise monitoring deployment."},
+{t:"AI Dataset Quality and Leakage Auditor",k:"Data Quality",c:"ai",s:"",d:"A command-line tool that applies heuristic checks for data-quality problems and leakage risks and writes JSON and Markdown reports.",g:"Catch dataset problems before they distort model results.",a:"Rule-based checks inspect a dataset for quality issues and potential leakage patterns, and the tool writes structured JSON and Markdown reports for review.",f:["Dataset","Heuristic checks","JSON + Markdown report"],x:["Python","CLI","JSON","Markdown"],o:"Heuristic findings that require human review."},
+{t:"Predictive Maintenance Lab",k:"Analytics",c:"ai",s:"",d:"A workflow for equipment-failure classification and remaining-useful-life estimation using synthetic data.",g:"Understand the predictive-maintenance workflow from data to estimates.",a:"Synthetic equipment data feeds a failure classifier and a remaining-useful-life estimator in a Python machine-learning workflow.",f:["Synthetic data","Classifier","RUL estimator","Evaluation"],x:["Python","scikit-learn","Classification","RUL"],o:"Synthetic-data prototype; not validated for industrial deployment."}];
+var $=function(i){return document.getElementById(i)},E=function(t,h){var e=document.createElement(t);if(h)e.innerHTML=h;return e};
+var tags=function(a){return a.map(function(x){return"<span>"+x+"</span>"}).join("")};
+SK.forEach(function(s){var d=E("div","<h3>"+s[0].replace("&","&amp;")+"</h3><div class='tags'>"+tags(s[1].indexOf("|")>-1?s[1].split("|"):s[1].split(" "))+"</div>");d.className="card";$("sk").appendChild(d)});
+Object.keys(C).forEach(function(k,i){var b=E("button",C[k].replace("&","&amp;"));b.className="chip"+(i?"":" on");b.onclick=function(){document.querySelectorAll(".chip").forEach(function(x){x.classList.remove("on")});b.classList.add("on");document.querySelectorAll(".proj").forEach(function(p){p.style.display=(k==="all"||p.dataset.c.split(" ").indexOf(k)>-1)?"":"none"})};$("chips").appendChild(b)});
+var dg=$("dg");
+function open_(i){var p=P[i],L=CFG.LINKS[i+1]||{},lk="";
+ if(L.demo)lk+="<a class='btn p s' href='"+L.demo+"'>Live demo</a> ";if(L.repo)lk+="<a class='btn s' href='"+L.repo+"'>Source code</a>";
+ dg.innerHTML="<div class='dh'><div><div class='top'><span>"+p.k+"</span>"+(p.s?"<span class='st'>"+p.s+"</span>":"")+"</div><h3>"+p.t+"</h3></div><button class='ib' aria-label='Close' id='cl'>✕</button></div><div class='db'><h4>Goal</h4><p>"+p.g+"</p><h4>Approach</h4><p>"+p.a+"</p><h4>System flow</h4><div class='flow'>"+p.f.map(function(x){return"<b>"+x+"</b>"}).join("<i>→</i>")+"</div><h4>Technology</h4><div class='tags'>"+tags(p.x)+"</div><h4>Status and scope</h4><p>"+p.o+"</p>"+(lk?"<div class='btns' style='margin-top:18px'>"+lk+"</div>":"")+"</div>";
+ $("cl").onclick=function(){dg.close()};dg.showModal()}
+dg.addEventListener("click",function(e){if(e.target===dg)dg.close()});
+P.forEach(function(p,i){var a=E("article","<div class='top'><span>"+String(i+1).padStart(2,"0")+" · "+p.k+"</span>"+(p.s?"<span class='st'>"+p.s+"</span>":"")+"</div><h3>"+p.t+"</h3><p>"+p.d+"</p><div class='tags'>"+tags(p.x.slice(0,5))+"</div><span class='more'>View case study →</span>");
+ a.className="card proj";a.dataset.c=p.c;a.tabIndex=0;a.onclick=function(){open_(i)};a.onkeydown=function(e){if(e.key==="Enter")open_(i)};$("grid").appendChild(a)});
+CFG.RESUMES.forEach(function(r,i){var a=E("a",r.l);a.className="btn"+(i?"":" p");a.href=r.u;a.setAttribute("download","");(i?$("rs"):$("hb")).appendChild(a);if(!i)$("hb").insertBefore(a,$("hb").firstChild)});
+var r=document.documentElement;try{var t=localStorage.getItem("theme");if(t)r.setAttribute("data-theme",t)}catch(e){}
+$("tg").onclick=function(){var d=r.getAttribute("data-theme")==="dark"||(!r.getAttribute("data-theme")&&matchMedia("(prefers-color-scheme:dark)").matches),n=d?"light":"dark";r.setAttribute("data-theme",n);try{localStorage.setItem("theme",n)}catch(e){}};
+var M="ksanthusanthu14@gmail.com",cp=$("cp");
+cp.onclick=function(){try{navigator.clipboard.writeText(M).then(function(){cp.textContent="Copied";setTimeout(function(){cp.textContent="Copy email"},1800)},function(){cp.textContent=M})}catch(e){cp.textContent=M}};
+$("cf").onsubmit=function(e){e.preventDefault();location.href="mailto:"+M+"?subject="+encodeURIComponent("Portfolio enquiry from "+$("n").value)+"&body="+encodeURIComponent($("m").value+"\n\n"+$("n").value+" ("+$("e").value+")")};
+var ls=document.querySelectorAll(".links a");
+if("IntersectionObserver" in window){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting)ls.forEach(function(a){a.classList.toggle("on",a.getAttribute("href")==="#"+e.target.id)})})},{rootMargin:"-40% 0px -55% 0px"});document.querySelectorAll("section").forEach(function(s){io.observe(s)})}
+</script>
+</body>
+</html>
